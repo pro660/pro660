@@ -11,7 +11,9 @@
 
 **DBA를 준비하는 김형석입니다.**
 
-데이터베이스를 다룰 때는 변경 전후를 SQL로 확인합니다. 백업은 별도 환경에 복원해 실제로 조회할 수 있는지 검증합니다. 대학 개발 동아리에서는 실습용 API와 DB를 구성하고 매주 실습 세션을 운영했습니다. 실습과 검증 절차를 다른 사람도 따라 할 수 있도록 문서로 남깁니다.
+데이터베이스 성능과 장애 대응, 백업·복구를 공부하고 있습니다. 실습에서는 데이터를 변경하기 전후의 결과를 SQL로 비교했습니다. 백업은 별도 환경에 복원한 뒤 필요한 데이터를 조회할 수 있는지 확인했습니다.
+
+대학 개발 동아리에서는 실습용 API와 DB를 구성하고 매주 세션을 운영했습니다. 제가 확인한 결과와 검증 절차는 다른 사람도 따라 할 수 있도록 문서로 남깁니다.
 
 ### 기술 스택과 도구
 
@@ -23,6 +25,9 @@
       <img src="assets/profile/oracle.svg" alt="Oracle DB" />
       <img src="assets/profile/mysql.svg" alt="MySQL" />
       <img src="assets/profile/mariadb.svg" alt="MariaDB" />
+      <br />
+      <img src="assets/profile/sql.svg" alt="SQL" />
+      <img src="assets/profile/backup-restore.svg" alt="Backup &amp; Restore" />
     </td>
   </tr>
   <tr>
