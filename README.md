@@ -11,17 +11,51 @@
 
 **DBA를 준비하는 김형석입니다.**
 
-PostgreSQL에서 데이터를 저장하고 조회하는 과정과 장애가 났을 때 복구하는 방법을 공부하고 있습니다. Shards에서는 주문 데이터를 다른 DB로 옮겨 봤습니다. 복사 중에 어느 DB가 요청을 처리하는지, 전환 뒤에도 같은 주문을 조회할 수 있는지 확인했습니다.
+데이터베이스를 다룰 때는 변경 전후를 SQL로 확인합니다. 백업은 별도 환경에 복원해 실제로 조회할 수 있는지 검증합니다. 대학 개발 동아리에서는 실습용 API와 DB를 구성하고 매주 실습 세션을 운영했습니다. 실습과 검증 절차를 다른 사람도 따라 할 수 있도록 문서로 남깁니다.
 
 ### 기술 스택과 도구
 
-| 분야 | 사용 경험과 학습 범위 |
-| :--- | :--- |
-| **데이터베이스** | <img src="assets/profile/postgresql.svg" alt="PostgreSQL" /> Shards에 사용<br /><img src="assets/profile/oracle.svg" alt="Oracle DB" /> <img src="assets/profile/mysql.svg" alt="MySQL" /> 학습·실습 |
-| **터미널 · 실습 환경** | <img src="assets/profile/ubuntu.svg" alt="Ubuntu Linux" /> <img src="assets/profile/docker.svg" alt="Docker" /> · `psql`, Docker Compose |
-| **백엔드** | <img src="assets/profile/java.svg" alt="Java" /> <img src="assets/profile/springboot.svg" alt="Spring Boot" /> DB 동작을 확인하는 주문 API 구현 |
-| **보안** | 관리 기능의 조회·변경 권한 분리 실습. 웹 보안과 포너블 기초 학습 |
-| **AI 도구** | <img src="assets/profile/chatgpt.svg" alt="ChatGPT" /> <img src="assets/profile/copilot.svg" alt="Copilot" /> 제안받은 SQL과 코드는 동작을 이해한 뒤 직접 실행해 확인합니다. |
+<table>
+  <tr>
+    <th scope="row"><img src="assets/profile/stack-database.svg" alt="데이터베이스" /></th>
+    <td>
+      <img src="assets/profile/postgresql.svg" alt="PostgreSQL" />
+      <img src="assets/profile/oracle.svg" alt="Oracle DB" />
+      <img src="assets/profile/mysql.svg" alt="MySQL" />
+      <img src="assets/profile/mariadb.svg" alt="MariaDB" />
+    </td>
+  </tr>
+  <tr>
+    <th scope="row"><img src="assets/profile/stack-terminal.svg" alt="터미널 · 실습 환경" /></th>
+    <td>
+      <img src="assets/profile/ubuntu.svg" alt="Ubuntu Linux" />
+      <img src="assets/profile/docker.svg" alt="Docker" />
+      <img src="assets/profile/psql.svg" alt="psql" />
+      <img src="assets/profile/docker-compose.svg" alt="Docker Compose" />
+    </td>
+  </tr>
+  <tr>
+    <th scope="row"><img src="assets/profile/stack-backend.svg" alt="백엔드" /></th>
+    <td>
+      <img src="assets/profile/java.svg" alt="Java" />
+      <img src="assets/profile/springboot.svg" alt="Spring Boot" />
+    </td>
+  </tr>
+  <tr>
+    <th scope="row"><img src="assets/profile/stack-security.svg" alt="보안" /></th>
+    <td>
+      <img src="assets/profile/pwnable.svg" alt="포너블" />
+      <img src="assets/profile/web-hacking.svg" alt="Web Hacking" />
+    </td>
+  </tr>
+  <tr>
+    <th scope="row"><img src="assets/profile/stack-ai.svg" alt="AI 도구" /></th>
+    <td>
+      <img src="assets/profile/chatgpt.svg" alt="ChatGPT" />
+      <img src="assets/profile/copilot.svg" alt="Copilot" />
+    </td>
+  </tr>
+</table>
 
 ## 프로젝트 소개
 
