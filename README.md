@@ -54,6 +54,12 @@
     </td>
   </tr>
   <tr>
+    <th scope="row"><img src="assets/profile/stack-testing.svg" alt="테스트" /></th>
+    <td>
+      <img src="assets/profile/k6.svg" alt="k6" />
+    </td>
+  </tr>
+  <tr>
     <th scope="row"><img src="assets/profile/stack-ai.svg" alt="AI 도구" /></th>
     <td>
       <img src="assets/profile/chatgpt.svg" alt="ChatGPT" />
@@ -80,6 +86,8 @@
 - **두 PC에서 성능 측정** · A·B는 제 PC에, 샤드 C는 팀원의 PC에 두고 로컬·원격 구성을 비교했습니다. 버킷을 원격 C로 옮긴 뒤 A 컨테이너의 평균 CPU는 6.71%에서 2.24%로 줄고, C는 4.32%에서 7.59%로 늘었습니다. 같은 실험에서 A에 남은 사용자의 조회 p95는 28.84ms에서 56.55ms로 증가했습니다.
 
 **남은 과제** · 메타 DB 재연결과 백업 세트 복원을 검증했습니다. 메타 DB 장애 중에도 서비스 중단 시간을 줄이려면 대기 DB를 두고 장애 전환을 검증해야 합니다.
+
+**부하 테스트 계획** · k6로 주문 조회 API의 동시 요청을 단계적으로 늘리면서 처리량, p95 응답 시간, 오류율을 측정할 계획입니다.
 
 <a href="https://github.com/pro660/Shards"><img src="assets/profile/repo-link.svg" alt="Shards 저장소 열기" /></a>  
 [재배치·복원 시연](https://github.com/pro660/Shards/blob/main/docs/demo.md) · [성능 측정 조건과 결과](https://github.com/pro660/Shards/blob/main/docs/performance.md)
