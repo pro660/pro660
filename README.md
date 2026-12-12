@@ -37,6 +37,7 @@
       <img src="assets/profile/docker.svg" alt="Docker" />
       <img src="assets/profile/psql.svg" alt="psql" />
       <img src="assets/profile/docker-compose.svg" alt="Docker Compose" />
+      <img src="assets/profile/powershell.svg" alt="PowerShell" />
     </td>
   </tr>
   <tr>
@@ -44,6 +45,7 @@
     <td>
       <img src="assets/profile/java.svg" alt="Java" />
       <img src="assets/profile/springboot.svg" alt="Spring Boot" />
+      <img src="assets/profile/hikaricp.svg" alt="HikariCP" />
     </td>
   </tr>
   <tr>
@@ -57,6 +59,7 @@
     <th scope="row"><img src="assets/profile/stack-testing.svg" alt="테스트" /></th>
     <td>
       <img src="assets/profile/k6.svg" alt="k6" />
+      <img src="assets/profile/jmx.svg" alt="JMX" />
     </td>
   </tr>
   <tr>
