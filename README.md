@@ -94,7 +94,7 @@
 <summary><strong>이전 활동과 프로젝트</strong></summary>
 
 - **2026 · 멋쟁이사자처럼 대학 팀장** · 매주 화요일 실습 세션을 운영했습니다. 학생들이 브라우저에서 요청을 보내고 응답을 확인할 수 있도록 실습용 API와 DB를 구성했습니다.
-- **웹 프로젝트** · [CheChe](https://github.com/pro660/KSPO) · [입을래?](https://github.com/pro660/Hackathon_FE) · [CAM-PL](https://github.com/pro660/CAM-PL-FE) · [올담](https://github.com/pro660/alldam) · [너랑나랑](https://github.com/pro660/UandMe) · [담다](https://github.com/pro660/Likelion_Minihackathon)
+- **웹 프로젝트** · [입을래?](https://github.com/pro660/Hackathon_FE) · [너랑나랑](https://github.com/pro660/UandMe)
 
 </details>
 
