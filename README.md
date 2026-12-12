@@ -74,7 +74,7 @@
 
 <a href="https://github.com/pro660/Shards"><img src="assets/profile/shards.png" width="360" alt="Shards · PostgreSQL 분산 DB · GitHub 저장소" /></a>
 
-**2026.10–현재 · 팀 캡스톤**  
+**2026.10–2026.12.12 · 팀 캡스톤**  
 `PostgreSQL` `SQL` `Docker Compose` `Java` `Spring Boot`
 
 주문을 여러 PostgreSQL DB에 저장하고 샤드를 추가하면 필요한 주문만 옮길 수 있게 만든 프로젝트입니다.
