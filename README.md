@@ -101,6 +101,7 @@
 <details>
 <summary><strong>오픈소스 기여</strong></summary>
 
+- **HikariCP** · [Shards](https://github.com/pro660/Shards/blob/main/docs/performance.md)에서 메타 DB의 커넥션 풀 크기를 조정해 연결 대기를 줄인 경험을 계기로 HikariCP의 풀 생성과 종료 과정을 살펴봤습니다. 첫 연결을 만드는 도중 `close()`를 호출해도 풀이 계속 실행되는 문제를 재현하고, 뒤늦게 생성된 풀을 바로 닫도록 수정해 로컬 테스트 9건을 통과했습니다. [제출한 PR #2456](https://github.com/brettwooldridge/HikariCP/pull/2456)
 - **v2hub-panel** · 구독 편집 후 실제 설정 수가 표시되도록 저장 API 응답 처리를 수정했습니다. [병합된 PR #2](https://github.com/nestthub/v2hub-panel/pull/2)
 - **hercycle-ai** · 모바일 닫기 버튼에 44×44px 터치 영역과 스크린 리더용 이름을 추가했습니다. [병합된 PR #415](https://github.com/khushi897920-lang/hercycle-ai/pull/415)
 
